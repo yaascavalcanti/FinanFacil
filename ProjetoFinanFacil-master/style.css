@@ -1,0 +1,469 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif; /* Usando Inter como padrão */
+  box-sizing: border-box; /* Adicionado para evitar problemas de layout */
+}
+
+/* --- ESTILOS GERAIS E MOBILE --- */
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffd3d3;
+  height: 82px;
+  padding: 10px 20px; /* Adicionado padding lateral */
+}
+
+.logo {
+  width: 150px;
+}
+
+header .VIP {
+  font-size: 15px;
+  color: #000000;
+  font-weight: 600;
+  background-color: #bdffd1;
+  border: none;
+  height: 39px;
+  width: 155px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* Seção Principal */
+.principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center; /* Centralizar texto no mobile */
+}
+
+h1 {
+  margin: 20px auto;
+  width: 80%;
+  max-width: 300px;
+  color: #121112;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+main p {
+  width: 80%;
+  max-width: 350px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 30px;
+}
+
+.caixa {
+  /* Estilos do formulário flutuante no mobile */
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 19.3px 7px rgba(0, 0, 0, 0.25);
+  width: 280px;
+  padding: 20px;
+  margin: 20px auto 50px auto;
+  text-align: center;
+}
+
+.caixa h2 {
+  font-size: 18px;
+  font-weight: 900;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+.caixa p {
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.caixa input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 11px;
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none;
+}
+
+.caixa input::placeholder {
+  color: #cfcfcf;
+  font-weight: 900;
+  font-size: 10px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 15px;
+  background-color: #ff7777;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-primary:hover {
+  background-color: #b86767;
+}
+
+/* Seção de Funcionalidades (.fun) */
+.fun {
+  padding: 40px 20px;
+  background: linear-gradient(148deg, #fda9bb 7.26%, #d1fbcb 96.6%);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h3 {
+  color: #000;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.card-funcionalidade {
+  /* Novo nome para a classe, layout horizontal no mobile */
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  height: auto; /* Ajustado para auto */
+  padding: 15px;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 -6px 0 0 rgba(30, 163, 70, 0.79);
+  margin: 15px 0;
+}
+
+.card-funcionalidade .icone {
+  width: 40px;
+  height: 40px;
+  margin: 0 15px 0 0;
+  padding: 0;
+}
+
+.card-funcionalidade h4 {
+  text-align: left;
+  font-size: 15px;
+  font-weight: 900;
+  margin: 5px 0;
+}
+
+.card-funcionalidade p {
+  font-size: 12px;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+/* Seção Simples de Usar (.secao-simples) */
+.secao-simples {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.titulo-simples {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  background: #d7ffd7;
+  padding: 10px 20px;
+  border-radius: 28px;
+  width: 100%;
+  max-width: 300px; /* Limite no mobile */
+  text-align: center;
+  line-height: 1.2;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 coluna no mobile */
+  gap: 30px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card-simples {
+  display: flex;
+  background: #d7ffd7;
+  padding: 15px 20px;
+  border-radius: 14px;
+  width: 100%;
+  min-height: auto;
+  position: relative;
+  margin-bottom: 0;
+}
+
+.icons {
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.numero {
+  width: 30px;
+  height: 30px;
+  background: #ff98a4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+  font-size: 14px;
+}
+
+.icone-simples {
+  /* Corrigindo a classe para não conflitar com .icone da seção .fun */
+  width: 45px;
+  margin-top: 10px;
+  opacity: 0.85;
+}
+
+.card-simples h3 {
+  margin: 5px 0;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.card-simples p {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #333;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+/* Seção do Formulário Final (.hero) */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(148deg, #f8c3c8 7.26%, #c8e6c9 96.6%);
+}
+
+.hero h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.hero .sub {
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.cardao {
+  background-color: #fff;
+  opacity: 1; /* Removendo opacidade baixa */
+  padding: 25px;
+  border-radius: 14px;
+  max-width: 400px; /* Limite no mobile */
+  margin: 0 auto;
+}
+
+.cardao input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 2px solid #cfcfcf;
+  border-radius: 12px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.cardao button {
+  width: 100%;
+  padding: 15px;
+  background: #ff8686;
+  border: none;
+  border-radius: 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+footer {
+  background: #0f2a42;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+}
+
+/* --- MEDIA QUERY (Desktop/Tablet) --- */
+
+@media screen and (min-width: 768px) {
+  /* Header */
+  header {
+    padding: 10px 8%;
+  }
+
+  /* Seção Principal */
+  .principal {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 5%;
+  }
+
+  main {
+    align-items: flex-start;
+    text-align: left;
+    width: 50%;
+    max-width: 600px;
+  }
+
+  h1 {
+    font-size: 54px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  main p {
+    font-size: 16px;
+    width: 100%;
+    text-align: left;
+    margin-top: 20px;
+  }
+
+  .caixa {
+    /* Box do Formulário Flutuante */
+    width: 380px;
+    height: 420px;
+    margin: 0;
+    padding: 30px;
+  }
+
+  /* Seção de Funcionalidades (.fun) */
+  .fun {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 80px 5%;
+    height: auto; /* Deixar a altura dinâmica */
+  }
+
+  h3 {
+    width: 100%;
+    font-size: 40px;
+    margin-bottom: 50px;
+  }
+
+  .card-funcionalidade {
+    /* Layout Vertical no Desktop */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    height: 300px;
+    padding: 30px 15px;
+    text-align: center;
+  }
+
+  .card-funcionalidade .icone {
+    width: 60px;
+    height: 60px;
+    margin: 0 0 15px 0;
+  }
+
+  .card-funcionalidade h4 {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .card-funcionalidade p {
+    text-align: center;
+    font-size: 14px;
+  }
+
+  /* Seção Simples de Usar (.secao-simples) */
+  .secao-simples {
+    padding: 80px 20px;
+  }
+
+  .titulo-simples {
+    font-size: 34px;
+    max-width: 600px;
+    padding: 10px 40px;
+    margin-bottom: 60px;
+  }
+
+  .grid-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 60px 80px; /* Espaçamento ajustado */
+    max-width: 900px;
+  }
+
+  .card-simples {
+    width: 400px; /* Tamanho maior para desktop */
+    padding: 22px 30px;
+  }
+  
+  .icone-simples {
+      width: 55px;
+      margin-top: 20px;
+  }
+
+  /* Seção do Formulário Final (.hero) */
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero .sub {
+    font-size: 18px;
+    margin-bottom: 50px;
+  }
+
+  .cardao {
+    max-width: 600px; /* Aumentando o formulário para desktop */
+    padding: 40px;
+  }
+
+  .cardao button {
+    margin-top: 30px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
